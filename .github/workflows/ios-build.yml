@@ -1,0 +1,41 @@
+name: iOS Build (Manuel)
+
+# iOS derlemesi macOS + Xcode gerektirir; Windows'tan dogrudan yapilamaz.
+# Bu workflow elle tetiklenir (Actions sekmesi -> Run workflow) ve
+# macOS runner'da `tauri ios init` + imzasiz IPA derlemesi dener.
+on:
+  workflow_dispatch:
+
+jobs:
+  build-ios:
+    runs-on: macos-14
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node.js kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Rust + iOS hedefleri kur
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios,aarch64-apple-ios-sim
+
+      - name: Bagimliliklari kur
+        run: npm install
+
+      - name: iOS projesi olustur
+        run: npm run ios:init
+
+      - name: Imzasiz IPA derle
+        run: npx tauri ios build --no-sign
+
+      - name: IPA artifact yukle
+        uses: actions/upload-artifact@v4
+        with:
+          name: ply-launcher-ios-ipa
+          path: src-tauri/gen/apple/build/**/*.ipa
+          if-no-files-found: warn

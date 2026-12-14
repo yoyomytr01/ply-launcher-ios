@@ -77,6 +77,10 @@ npm run ios:build
 
 Çıktılar `src-tauri/gen/apple/build/` altında üretilir. İmzalama adımı için üretilen Xcode projesinde **Signing & Capabilities** bölümünden kendi **Team** hesabınızı seçiniz.
 
+> **Windows'tan doğrulama (yapıldı):** Frontend derlemesi (`npm run build`) ve Rust kontrolü (`cargo check`) Windows'ta başarıyla çalışıyor. Ancak `tauri ios` alt komutları Windows'taki Tauri CLI'da yoktur (`error: unrecognized subcommand 'ios'`) — Xcode projesi üretimi ve IPA derlemesi **macOS** gerektirir.
+>
+> **Alternatif:** Repodaki **Actions → "iOS Build (Manuel)"** workflow'unu elle tetiklerseniz GitHub'ın macOS runner'ında `ios init` + imzasız IPA derlemesi denenir ve `.ipa` artifact olarak indirilebilir (ilk koşu deneme niteliğindedir).
+
 ### İmzalı Kurulum Notları
 
 - Ücretsiz Apple ID ile provisioning: aynı anda sınırlı sayıda uygulama ve 7 günlük sertifika geçerlilik süresi vardır.
