@@ -1,0 +1,15 @@
+{
+  "launcher_name": "Ply Launcher",
+  "server_address": "acted-tumor.tun.ply.gg",
+  "minecraft_version": "1.21.1",
+  "loader": "neoforge",
+  "loader_version": "21.1.243",
+  "modpack_url": "bundled:create-fly-high",
+  "news_url": "",
+  "update_url": "",
+  "microsoft_client_id": "",
+  "server_status_url": "https://api.mcsrvstat.us/3/",
+  "ram_mb": 3072,
+  "java_path": "",
+  "game_dir": ""
+}

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.log
+*.part
+icon-source.png
+.smoke-game/
+packaging/arch/*.tar.gz
+*.mrpack
+*.ipa
+Payload/
+*.mobileprovision
+*.app/
+DerivedData/

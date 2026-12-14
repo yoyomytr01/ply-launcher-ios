@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "title": "Yeni sezon başlıyor!",
+      "body": "Sunucumuzda yeni sezon 1 Ocak'ta başlıyor. Detaylar için Discord'a göz at.",
+      "date": "2026-12-11",
+      "tag": "Duyuru",
+      "url": "https://example.com/haber/1",
+      "image": "https://example.com/gorsel.png"
+    },
+    {
+      "title": "Mod paketi güncellendi",
+      "body": "Sunucu mod paketi 1.0.0 sürümüne güncellendi. Launcher bir sonraki açılışta modları otomatik eşitler.",
+      "date": "2026-12-10",
+      "tag": "Güncelleme"
+    }
+  ]
+}

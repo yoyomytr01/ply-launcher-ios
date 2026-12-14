@@ -1,0 +1,14 @@
+{
+  "name": "Ply Sunucu Paketi",
+  "version": "1.0.0",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.243",
+  "delete_obsolete": true,
+  "mods": [
+    {
+      "name": "ornek-mod-1.0.0.jar",
+      "url": "https://ornek.example.com/mods/ornek-mod-1.0.0.jar",
+      "sha1": "0123456789abcdef0123456789abcdef01234567"
+    }
+  ]
+}
